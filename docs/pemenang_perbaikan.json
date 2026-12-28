@@ -1,0 +1,1 @@
+{"kolom": ["naik1", "naik3", "naik6", "naik12", "goyang", "tetap", "riwayat", "wajar", "kom_naik1", "kom_naik3", "beda_pasar", "neg_naik3", "dunia_naik3", "musim_deret", "musim_kom", "bulan_ke", "riwayat_deret", "musim", "negara_terkini", "momentum", "harga_rendah", "kategori"], "setelan": {"learning_rate": 0.03, "max_iter": 600}, "gabung": ["pohon"]}
