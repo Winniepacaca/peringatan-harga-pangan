@@ -50,3 +50,12 @@ Aturan:
 - Langkah berikutnya dibangun di atas pemenang langkah sebelumnya.
 - Pemenang akhir dibandingkan sekali dengan model tahap 2 di 2023 dan 2024. Ia menggantikan model tahap 2 hanya kalau AP-nya lebih tinggi dan ketepatan 10% teratasnya tidak lebih rendah di kedua tahun.
 - 2023-2024 sudah pernah dipakai menilai model tahap 2, jadi angka di sana bukan uji yang benar-benar baru. Harga 2025 ke atas tetap tidak dibaca.
+
+## Uji akhir (ditulis dan dikunci sebelum harga 2025 ke atas dibuka)
+- Model: pemenang tahap 4 (`docs/pemenang_perbaikan.json`), tanpa perubahan. Dilatih sekali dari label yang selesai sebelum 2025.
+- Data uji: semua prediksi untuk bulan Januari 2025 sampai bulan terakhir yang hasil tiga bulannya sudah ada. Definisi lonjakan, saringan, dan fitur sama seperti sebelumnya.
+- Ukuran utama: ketepatan 10% peringatan teratas, dihitung per tahun (2025 dan 2026), dibanding patokan "harga rendah" pada baris yang sama.
+- Berhasil kalau di kedua tahun ketepatannya lebih tinggi dari patokan dan batas bawah selang 95% selisihnya (bootstrap per negara, berpasangan) di atas nol. Selain itu dilaporkan sebagai tidak berhasil atau berhasil sebagian.
+- Laporan tambahan, tidak menentukan keberhasilan: model tahap 2, average precision, hasil per negara dan kategori, kecocokan peluang, serta Indonesia (`aggregate`, terpisah).
+- Dijalankan sekali. Setelah itu data 2025-2026 tidak boleh dipakai memilih atau memperbaiki model. Kalau ada kesalahan kode, perbaikannya dan kedua hasil dilaporkan.
+- Kelemahan yang sudah diketahui: saringan salah catat melihat harga satu bulan sesudahnya, jadi sebagian kecil baris dibuang dengan informasi yang belum ada pada hari prediksi. Jumlah yang terdampak dilaporkan.
