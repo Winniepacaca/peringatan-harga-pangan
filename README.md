@@ -2,9 +2,9 @@
 
 Bisakah lonjakan harga pangan diperkirakan tiga bulan sebelumnya? Proyek ini memakai 4,7 juta harga bulanan dari 99 negara (WFP).
 
-**Status:** tahap 2 selesai. Di 2023-2024, 38% dari 10% peringatan teratas model diikuti lonjakan, dibanding 31-32% untuk patokan terbaik dan 11-13% untuk tebakan acak. Uji akhir pada data 2025 ke atas belum dijalankan. Untuk Indonesia hasilnya belum bisa disimpulkan.
+**Status:** tahap 3 selesai. Di 2023-2024, 38% dari 10% peringatan teratas model diikuti lonjakan, dibanding 31-32% untuk patokan terbaik dan 11-13% untuk tebakan acak. Menambah kurs, harga dunia, dan curah hujan tidak terbukti membantu. Uji akhir pada data 2025 ke atas belum dijalankan. Untuk Indonesia hasilnya belum bisa disimpulkan.
 
-Lihat [laporan tahap 1](docs/laporan_tahap1.md), [laporan tahap 2](docs/laporan_tahap2.md), dan [rancangan](docs/rancangan.md).
+Lihat [laporan tahap 1](docs/laporan_tahap1.md), [laporan tahap 2](docs/laporan_tahap2.md), [laporan tahap 3](docs/laporan_tahap3.md), dan [rancangan](docs/rancangan.md).
 
 ![Model dan patokan](docs/gambar/6_model_vs_patokan.png)
 

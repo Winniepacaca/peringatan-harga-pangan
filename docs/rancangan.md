@@ -35,3 +35,4 @@ Data bersih, laporan kualitas, definisi lonjakan, patokan sederhana, dan keputus
 - Kelompok dipakai hanya kalau average precision naik dan batas bawah selang 95% kenaikannya (bootstrap per negara, berpasangan) di atas nol.
 - Hanya gabungan yang lolos dibandingkan dengan model tahap 2 di 2023-2024. Kalau tidak ada yang lolos, model tahap 2 tetap dipakai.
 - Semua data luar juga berhenti di bulan t-1.
+- Hujan: 40 negara dengan pengamatan terbanyak (36 punya data). Pasar dicocokkan ke kabupaten dulu, lalu provinsi. Fiturnya hujan 1, 3, 6, dan 12 bulan terakhir dibanding rata-rata jangka panjang, ditambah musim hujan yang biasa. Wilayah tanpa data dibiarkan kosong. Dinilai pada semua baris 2021-2022, sama seperti kelompok lain.

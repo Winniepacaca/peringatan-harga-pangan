@@ -1,0 +1,222 @@
+{
+  "lisensi": "CC BY",
+  "diunduh": "2026-12-28T12:08:02+00:00",
+  "file": [
+    {
+      "file": "lby-rainfall-subnat-full.csv",
+      "byte": 5229330,
+      "url": "https://data.humdata.org/dataset/503fe323-664e-409a-abc4-10c0f4b063e5/resource/5d70830a-4f8d-44be-83ff-2c15e4e1f3a6/download/lby-rainfall-subnat-full.csv",
+      "diperbarui": "2026-12-15T14:59:06.471034"
+    },
+    {
+      "file": "lbn-rainfall-subnat-full.csv",
+      "byte": 6075807,
+      "url": "https://data.humdata.org/dataset/e1e43579-ea0c-4d78-8126-e798f551cce0/resource/fed0a260-0fd7-442b-9399-55f45aa3f362/download/lbn-rainfall-subnat-full.csv",
+      "diperbarui": "2026-12-15T14:41:04.781450"
+    },
+    {
+      "file": "tgo-rainfall-subnat-full.csv",
+      "byte": 7087993,
+      "url": "https://data.humdata.org/dataset/e9318e0d-0604-429d-9fe1-14926d99e188/resource/4ec19397-c832-4cf9-8bb2-b8ca369b1f5a/download/tgo-rainfall-subnat-full.csv",
+      "diperbarui": "2026-12-15T14:50:41.241609"
+    },
+    {
+      "file": "rwa-rainfall-subnat-full.csv",
+      "byte": 7201906,
+      "url": "https://data.humdata.org/dataset/80e9b2b6-a772-4390-89d8-5c50ad80c663/resource/a3eaa5a2-56ce-41a8-ad91-7ecbd65de8e8/download/rwa-rainfall-subnat-full.csv",
+      "diperbarui": "2026-12-15T14:57:32.999702"
+    },
+    {
+      "file": "gmb-rainfall-subnat-full.csv",
+      "byte": 7399406,
+      "url": "https://data.humdata.org/dataset/441a0216-2dce-4cc0-85d5-fe567fc5b90e/resource/c0d50ba8-acfe-4848-b73e-9879ebbf2c0b/download/gmb-rainfall-subnat-full.csv",
+      "diperbarui": "2026-12-15T14:46:47.579612"
+    },
+    {
+      "file": "gin-rainfall-subnat-full.csv",
+      "byte": 8697008,
+      "url": "https://data.humdata.org/dataset/2eab4635-eeff-4179-b415-5c03298b400b/resource/3dc7f12c-0cd9-4187-b053-664a4852572d/download/gin-rainfall-subnat-full.csv",
+      "diperbarui": "2026-12-15T15:10:00.069573"
+    },
+    {
+      "file": "gnb-rainfall-subnat-full.csv",
+      "byte": 8802766,
+      "url": "https://data.humdata.org/dataset/248d852e-6ea0-4902-803c-9cc8641f6340/resource/ac661d86-c6a3-4f1a-a841-9fd4d1db04d7/download/gnb-rainfall-subnat-full.csv",
+      "diperbarui": "2026-12-15T14:54:53.037442"
+    },
+    {
+      "file": "arm-rainfall-subnat-full.csv",
+      "byte": 10264679,
+      "url": "https://data.humdata.org/dataset/06b5227a-f6d2-450f-903e-aff35f740e1b/resource/40d2bfd4-9ba9-422e-8276-09f620e7c34d/download/arm-rainfall-subnat-full.csv",
+      "diperbarui": "2026-12-15T14:38:26.689493"
+    },
+    {
+      "file": "sen-rainfall-subnat-full.csv",
+      "byte": 11281756,
+      "url": "https://data.humdata.org/dataset/89612281-857e-4c8a-9fb5-67f57556f497/resource/ff61d715-cc49-45f3-bc73-fdbb1cb7ea63/download/sen-rainfall-subnat-full.csv",
+      "diperbarui": "2026-12-15T14:53:14.414993"
+    },
+    {
+      "file": "mli-rainfall-subnat-full.csv",
+      "byte": 11693133,
+      "url": "https://data.humdata.org/dataset/44da9888-81dc-4b9a-b0d9-1d4c2e515318/resource/1fa3b640-9c74-4f9c-8c2d-80c2b4f54904/download/mli-rainfall-subnat-full.csv",
+      "diperbarui": "2026-12-15T15:10:51.445938"
+    },
+    {
+      "file": "bfa-rainfall-subnat-full.csv",
+      "byte": 11808041,
+      "url": "https://data.humdata.org/dataset/9bef48d0-a29f-4ce8-9b9d-e6ddaa5a7ad1/resource/3550ab16-5acf-460a-9853-f58e5b8ab12b/download/bfa-rainfall-subnat-full.csv",
+      "diperbarui": "2026-12-15T14:36:23.602861"
+    },
+    {
+      "file": "kgz-rainfall-subnat-full.csv",
+      "byte": 13967239,
+      "url": "https://data.humdata.org/dataset/f178de8a-727e-4aa6-a1fa-9377d2456656/resource/0a4c1072-b0fb-4754-918e-3694b8b5c771/download/kgz-rainfall-subnat-full.csv",
+      "diperbarui": "2026-12-15T15:04:45.150588"
+    },
+    {
+      "file": "ner-rainfall-subnat-full.csv",
+      "byte": 14045985,
+      "url": "https://data.humdata.org/dataset/7fd33ae6-57ad-4459-93ea-80033e3aebc5/resource/febb0cf6-07da-4a2a-83ad-a14420dfd25b/download/ner-rainfall-subnat-full.csv",
+      "diperbarui": "2026-12-15T15:04:40.964594"
+    },
+    {
+      "file": "cmr-rainfall-subnat-full.csv",
+      "byte": 14194875,
+      "url": "https://data.humdata.org/dataset/18589fad-1821-482f-8c75-145387b2e00a/resource/999dacd6-054a-4101-8544-d1b8d73b9ddf/download/cmr-rainfall-subnat-full.csv",
+      "diperbarui": "2026-12-15T15:08:38.256830"
+    },
+    {
+      "file": "syr-rainfall-subnat-full.csv",
+      "byte": 14870330,
+      "url": "https://data.humdata.org/dataset/7f866980-92df-427d-997d-4aab0bf4f968/resource/dcdb5e03-4d4d-4479-a06c-cbe0a206dfd3/download/syr-rainfall-subnat-full.csv",
+      "diperbarui": "2026-12-15T14:50:45.965289"
+    },
+    {
+      "file": "npl-rainfall-subnat-full.csv",
+      "byte": 17226214,
+      "url": "https://data.humdata.org/dataset/ef3ae2e6-1302-4fac-b183-92ff5e78e10d/resource/7fdfce1e-b6df-403b-be59-9065b3cac549/download/npl-rainfall-subnat-full.csv",
+      "diperbarui": "2026-12-15T14:44:51.125724"
+    },
+    {
+      "file": "ben-rainfall-subnat-full.csv",
+      "byte": 17487035,
+      "url": "https://data.humdata.org/dataset/d640a6e4-6b1d-4abd-81f3-167bda2cef90/resource/ed986a95-031e-4cdd-a62c-fe5593bf2404/download/ben-rainfall-subnat-full.csv",
+      "diperbarui": "2026-12-15T14:36:29.536599"
+    },
+    {
+      "file": "caf-rainfall-subnat-full.csv",
+      "byte": 17952811,
+      "url": "https://data.humdata.org/dataset/dc9bdc85-9982-46c8-80cc-918db6d5320a/resource/502a0ed6-61d3-4cf1-802a-6b0c40e39c7b/download/caf-rainfall-subnat-full.csv",
+      "diperbarui": "2026-12-15T14:57:03.614923"
+    },
+    {
+      "file": "tcd-rainfall-subnat-full.csv",
+      "byte": 18289391,
+      "url": "https://data.humdata.org/dataset/1caecd73-7e80-49ae-bbf4-cb068fa6f199/resource/fbf11b71-f173-4359-bb28-e1a30bb25baa/download/tcd-rainfall-subnat-full.csv",
+      "diperbarui": "2026-12-15T15:01:19.584716"
+    },
+    {
+      "file": "eth-rainfall-subnat-full.csv",
+      "byte": 18753406,
+      "url": "https://data.humdata.org/dataset/423143be-315f-48d7-9e90-ae23738da564/resource/49e3a707-d153-423e-b22b-30484d678dd7/download/eth-rainfall-subnat-full.csv",
+      "diperbarui": "2026-12-15T14:38:00.970990"
+    },
+    {
+      "file": "mmr-rainfall-subnat-full.csv",
+      "byte": 20092925,
+      "url": "https://data.humdata.org/dataset/d490946d-c5e7-4b2c-b398-1066fa190be3/resource/73632190-04aa-463c-8064-add438201d4a/download/mmr-rainfall-subnat-full.csv",
+      "diperbarui": "2026-12-15T14:49:32.915386"
+    },
+    {
+      "file": "phl-rainfall-subnat-full.csv",
+      "byte": 20406647,
+      "url": "https://data.humdata.org/dataset/275e3ada-0b7d-4e10-9159-ec09970ff9e5/resource/671b718c-5fa8-45e9-801a-02212e21e809/download/phl-rainfall-subnat-full.csv",
+      "diperbarui": "2026-12-15T14:49:45.368043"
+    },
+    {
+      "file": "zmb-rainfall-subnat-full.csv",
+      "byte": 23039938,
+      "url": "https://data.humdata.org/dataset/829bc9ac-8542-4f18-a940-f15d63462113/resource/b959707b-0c8a-49a3-b2b2-a63ca523deb4/download/zmb-rainfall-subnat-full.csv",
+      "diperbarui": "2026-12-15T14:57:01.274508"
+    },
+    {
+      "file": "bol-rainfall-subnat-full.csv",
+      "byte": 26304904,
+      "url": "https://data.humdata.org/dataset/6bdf6f70-aee9-4892-a6ff-e5110277e10a/resource/52aa57a7-29ce-4e63-8b84-5e667acaa02d/download/bol-rainfall-subnat-full.csv",
+      "diperbarui": "2026-12-15T14:56:56.895010"
+    },
+    {
+      "file": "bdi-rainfall-subnat-full.csv",
+      "byte": 26973239,
+      "url": "https://data.humdata.org/dataset/b453999a-19e6-4a3a-92ea-0fff54c82913/resource/74c6a8e5-8879-45b3-b884-8a9e58002cf4/download/bdi-rainfall-subnat-full.csv",
+      "diperbarui": "2026-12-15T14:36:25.494464"
+    },
+    {
+      "file": "hti-rainfall-subnat-full.csv",
+      "byte": 28566755,
+      "url": "https://data.humdata.org/dataset/d55d711c-d2f9-4eb7-af35-235f3ec5ad27/resource/1ac4ef3c-8ed4-4c4b-8a82-57d567e0665e/download/hti-rainfall-subnat-full.csv",
+      "diperbarui": "2026-12-15T14:56:00.348989"
+    },
+    {
+      "file": "lao-rainfall-subnat-full.csv",
+      "byte": 34009379,
+      "url": "https://data.humdata.org/dataset/9d4ce780-0aa6-4cc4-983f-3aef58c93e78/resource/cd8610a5-d196-486f-a2f7-a124d0695e3a/download/lao-rainfall-subnat-full.csv",
+      "diperbarui": "2026-12-15T15:05:36.486248"
+    },
+    {
+      "file": "moz-rainfall-subnat-full.csv",
+      "byte": 34786726,
+      "url": "https://data.humdata.org/dataset/641a9118-4488-49e7-a0c6-efe9dc567987/resource/bfcfd7af-4846-42b6-9105-851598e461d5/download/moz-rainfall-subnat-full.csv",
+      "diperbarui": "2026-12-15T14:51:20.766299"
+    },
+    {
+      "file": "sdn-rainfall-subnat-full.csv",
+      "byte": 36515690,
+      "url": "https://data.humdata.org/dataset/139b7e9c-3c40-49e0-a44e-0eed6dad46d2/resource/e30c357b-05c3-44f1-97f1-1775726ce57c/download/sdn-rainfall-subnat-full.csv",
+      "diperbarui": "2026-12-15T14:48:32.164071"
+    },
+    {
+      "file": "tza-rainfall-subnat-full.csv",
+      "byte": 43329577,
+      "url": "https://data.humdata.org/dataset/6887105f-3bc0-48d6-b06c-ae706c4dba22/resource/ac71b7fb-ea85-4444-a84c-e135d2a7341e/download/tza-rainfall-subnat-full.csv",
+      "diperbarui": "2026-12-15T14:56:44.593123"
+    },
+    {
+      "file": "cod-rainfall-subnat-full.csv",
+      "byte": 49825817,
+      "url": "https://data.humdata.org/dataset/f2598b5c-b309-4c50-bc50-1ff7538b4689/resource/7dfbc1ab-2527-40af-bf96-c58309253dc9/download/cod-rainfall-subnat-full.csv",
+      "diperbarui": "2026-12-15T15:00:02.699698"
+    },
+    {
+      "file": "uga-rainfall-subnat-full.csv",
+      "byte": 55359885,
+      "url": "https://data.humdata.org/dataset/5ce9dfd7-b391-48cd-ad22-a6d0769fafe7/resource/991bb7ae-b262-4e05-b438-2a9281b97c84/download/uga-rainfall-subnat-full.csv",
+      "diperbarui": "2026-12-15T14:53:10.583223"
+    },
+    {
+      "file": "gtm-rainfall-subnat-full.csv",
+      "byte": 63811501,
+      "url": "https://data.humdata.org/dataset/3102d9d7-931c-498b-a957-b698fcb6be67/resource/ddb40804-da54-4967-b3ed-aec6ff61ea23/download/gtm-rainfall-subnat-full.csv",
+      "diperbarui": "2026-12-15T14:41:29.406118"
+    },
+    {
+      "file": "yem-rainfall-subnat-full.csv",
+      "byte": 65461526,
+      "url": "https://data.humdata.org/dataset/902bd76c-3f3c-42ad-8547-f9c31deb7937/resource/5d91232a-96a2-442b-8e7e-223aad7f8dad/download/yem-rainfall-subnat-full.csv",
+      "diperbarui": "2026-12-15T14:52:27.298841"
+    },
+    {
+      "file": "ukr-rainfall-subnat-full.csv",
+      "byte": 97418974,
+      "url": "https://data.humdata.org/dataset/0bc83cbf-d00a-48c7-94e2-f9b558385f34/resource/cbd67640-b986-4804-bdfa-cf4582af1783/download/ukr-rainfall-subnat-full.csv",
+      "diperbarui": "2026-12-15T15:11:27.371328"
+    },
+    {
+      "file": "nga-rainfall-subnat-full.csv",
+      "byte": 158280748,
+      "url": "https://data.humdata.org/dataset/ff5dba07-397b-44fb-b04f-bbca782ce793/resource/114874de-df99-4102-b4c8-b44e2db44a5e/download/nga-rainfall-subnat-full.csv",
+      "diperbarui": "2026-12-15T14:53:21.197809"
+    }
+  ]
+}

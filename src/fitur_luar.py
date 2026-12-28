@@ -1,10 +1,11 @@
-"""Fitur dari luar deret harga: kurs dan harga dunia. Semua berhenti di bulan t-1."""
+"""Fitur dari luar deret harga: kurs, harga dunia, dan hujan. Semua berhenti di bulan t-1."""
 import duckdb
 import numpy as np
 import openpyxl
 import pandas as pd
 
 from fitur import bangun_fitur
+from hujan import LUAR, baca_kode, fitur_hujan, hujan_bulanan, tempel_hujan
 from lonjakan import BATAS_UJI, OLAHAN
 from siapkan import AKAR
 
@@ -76,5 +77,7 @@ def bangun_lengkap(con=None):
     con = con or duckdb.connect()
     df = bangun_fitur(con, OLAHAN / "amatan.parquet")
     d = gabung(con, df, OLAHAN / "harga.parquet", hitung_kurs(con, OLAHAN / "harga.parquet"), *fitur_dunia(baca_dunia()))
+    bulanan = hujan_bulanan(con, LUAR / "hujan" / "*.csv")
+    d = tempel_hujan(con, d, OLAHAN / "harga.parquet", fitur_hujan(con, bulanan), baca_kode(set(bulanan.pcode)))
     assert len(d) == len(df)
     return d

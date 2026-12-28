@@ -5,6 +5,7 @@ from joblib import Parallel, delayed
 
 from fitur import FITUR
 from fitur_luar import KELOMPOK, bangun_lengkap
+from hujan import FITUR_HUJAN
 from lonjakan import OLAHAN
 from model import boosting, rapikan
 from patokan import ukur
@@ -27,15 +28,16 @@ def selang(y, kode, lama, baru, ulang=200):
 
 
 def main():
+    kelompok = {**KELOMPOK, "hujan": FITUR_HUJAN}
     df = rapikan(bangun_lengkap())
-    print(df[[k for g in KELOMPOK.values() for k in g]].isna().mean().round(3).to_string())
+    print(df[[k for g in kelompok.values() for k in g]].isna().mean().round(3).to_string())
     awal, akhir = "2021-01-01", "2023-01-01"
     uji = df[(df.bulan >= awal) & (df.bulan + pd.DateOffset(months=3) < akhir)]
     y, kode = uji.lonjak.to_numpy(float), pd.factorize(uji.negara)[0]
     dasar = bangun_tebakan(df, FITUR, awal, akhir)
     ap, tepat = ukur(y, dasar)
     hasil = [{"data": "tahap 2", "ap": ap, "tepat_10persen": tepat}]
-    for nama, kolom in KELOMPOK.items():
+    for nama, kolom in kelompok.items():
         baru = bangun_tebakan(df, FITUR + kolom, awal, akhir)
         ap, tepat = ukur(y, baru)
         s = selang(y, kode, dasar, baru)
