@@ -28,3 +28,10 @@ Data bersih, laporan kualitas, definisi lonjakan, patokan sederhana, dan keputus
 - Model dianggap berguna kalau ketepatan 10% teratasnya lebih tinggi dari patokan "harga rendah" di kedua tahun, dan batas bawah selang 95% selisihnya (bootstrap per negara, berpasangan) di atas nol.
 - Negara tidak dijadikan fitur, supaya model bisa diuji di Indonesia. Uji Indonesia memakai baris `aggregate`, terpisah dari hasil utama, dan tidak dipakai memilih apa pun.
 - Harga 2025 ke atas tetap tidak dibaca.
+
+## Tahap 3: data luar (ditulis sebelum diuji)
+- Kelompok data diuji satu per satu di atas model tahap 2: kurs (dari data WFP), harga dunia (Bank Dunia), lalu curah hujan (WFP/CHIRPS).
+- Dilatih dari label yang selesai sebelum 2021, dinilai di 2021-2022. Setelan model tidak diubah.
+- Kelompok dipakai hanya kalau average precision naik dan batas bawah selang 95% kenaikannya (bootstrap per negara, berpasangan) di atas nol.
+- Hanya gabungan yang lolos dibandingkan dengan model tahap 2 di 2023-2024. Kalau tidak ada yang lolos, model tahap 2 tetap dipakai.
+- Semua data luar juga berhenti di bulan t-1.
