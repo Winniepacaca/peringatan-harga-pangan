@@ -36,3 +36,17 @@ Data bersih, laporan kualitas, definisi lonjakan, patokan sederhana, dan keputus
 - Hanya gabungan yang lolos dibandingkan dengan model tahap 2 di 2023-2024. Kalau tidak ada yang lolos, model tahap 2 tetap dipakai.
 - Semua data luar juga berhenti di bulan t-1.
 - Hujan: 40 negara dengan pengamatan terbanyak (36 punya data). Pasar dicocokkan ke kabupaten dulu, lalu provinsi. Fiturnya hujan 1, 3, 6, dan 12 bulan terakhir dibanding rata-rata jangka panjang, ditambah musim hujan yang biasa. Wilayah tanpa data dibiarkan kosong. Dinilai pada semua baris 2021-2022, sama seperti kelompok lain.
+
+## Tahap 4: satu putaran perbaikan (ditulis sebelum diuji)
+Tujuannya memperbaiki model sebelum uji akhir. Hanya satu putaran, dengan daftar percobaan tetap:
+
+1. **Pasar sekitar.** Pada bulan t-1, untuk komoditas yang sama di pasar lain senegara dalam jarak 250 km: rata-rata kenaikan 1 dan 3 bulan, bagian pasar yang sedang melonjak, jumlah pasar, dan posisi harga terhadap rata-rata 12 bulannya dibanding deret ini. Ditambah bagian deret yang sedang melonjak di pasar yang sama (komoditas lain) dan di seluruh negara (komoditas sama).
+2. **Setelan** (tujuh calon): belajar lebih pelan (0,03 x 600 pohon), lebih banyak pohon (0,06 x 600), pelan dengan 63 daun, separuh fitur per percabangan, bobot data terbaru dengan waktu paruh 5 dan 10 tahun, serta bobot akar per negara supaya negara besar tidak mendominasi.
+3. **Gabungan** (tiga calon): rata-rata peluang boosting + logistik, boosting + extra trees, dan ketiganya.
+
+Aturan:
+- Dinilai di dua jendela: 2019-2020 (dilatih dari label yang selesai sebelum 2019) dan 2021-2022 (sebelum 2021).
+- Satu langkah lolos kalau average precision naik di kedua jendela dan batas bawah selang 95% rata-rata kenaikannya (bootstrap per negara, berpasangan) di atas nol. Kalau beberapa calon lolos, diambil yang rata-rata AP-nya tertinggi.
+- Langkah berikutnya dibangun di atas pemenang langkah sebelumnya.
+- Pemenang akhir dibandingkan sekali dengan model tahap 2 di 2023 dan 2024. Ia menggantikan model tahap 2 hanya kalau AP-nya lebih tinggi dan ketepatan 10% teratasnya tidak lebih rendah di kedua tahun.
+- 2023-2024 sudah pernah dipakai menilai model tahap 2, jadi angka di sana bukan uji yang benar-benar baru. Harga 2025 ke atas tetap tidak dibaca.
