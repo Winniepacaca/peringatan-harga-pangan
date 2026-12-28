@@ -20,3 +20,11 @@ Data bersih, laporan kualitas, definisi lonjakan, patokan sederhana, dan keputus
 ## Batasan yang sudah diketahui
 - Pasar yang dipantau berubah dari tahun ke tahun, dan negara krisis lebih banyak tercatat. Hasil tidak mewakili seluruh dunia.
 - Data menunjukkan bulan harga, bukan tanggal terbitnya. Keterlambatan publikasi harus diperhitungkan sebelum model disebut siap pakai.
+
+## Tahap 2 (ditulis sebelum model dilatih)
+- Prediksi pada bulan t hanya memakai harga sampai bulan t-1, meniru keterlambatan publikasi.
+- Setelan model dipilih dengan average precision di 2021-2022, dilatih dari label yang selesai sebelum 2021.
+- Model terpilih dilatih ulang dari label yang selesai sebelum 2023, lalu dibandingkan dengan patokan di 2023 dan 2024 pada baris yang sama.
+- Model dianggap berguna kalau ketepatan 10% teratasnya lebih tinggi dari patokan "harga rendah" di kedua tahun, dan batas bawah selang 95% selisihnya (bootstrap per negara, berpasangan) di atas nol.
+- Negara tidak dijadikan fitur, supaya model bisa diuji di Indonesia. Uji Indonesia memakai baris `aggregate`, terpisah dari hasil utama, dan tidak dipakai memilih apa pun.
+- Harga 2025 ke atas tetap tidak dibaca.

@@ -18,7 +18,7 @@ SKOR = {"riwayat_deret": "Seberapa sering deret itu melonjak dulu",
         "harga_rendah": "Harga di bawah rata-rata 12 bulannya"}
 
 
-def hitung_skor(con, sumber):
+def hitung_skor(con, sumber, mulai="2023-01-01", hanya_berlabel=True):
     """Label dari bulan asal u baru diketahui pada u+3, jadi semua jendela berhenti di t-3."""
     con.execute(f"""
     CREATE OR REPLACE TEMP TABLE y AS SELECT *, (lebih > ln(1 + {AMBANG}))::INT AS lonjak FROM '{sumber}';
@@ -34,7 +34,7 @@ def hitung_skor(con, sumber):
       FROM y GROUP BY negara, kategori, bulan
       WINDOW w AS (PARTITION BY negara, kategori, month(bulan) ORDER BY bulan
                    RANGE BETWEEN UNBOUNDED PRECEDING AND INTERVAL 12 MONTH PRECEDING);""")
-    return con.execute("""
+    return con.execute(f"""
     WITH d AS (SELECT *, sum(lonjak) OVER w AS ds, count(lonjak) OVER w AS dn FROM y
                WINDOW w AS (PARTITION BY deret ORDER BY bulan
                             RANGE BETWEEN UNBOUNDED PRECEDING AND INTERVAL 3 MONTH PRECEDING))
@@ -44,7 +44,7 @@ def hitung_skor(con, sumber):
            (coalesce(neg.s, 0) + 50 * dasar) / (coalesce(neg.n, 0) + 50) AS negara_terkini,
            coalesce(lebih_lalu, 0) AS momentum, coalesce(di_bawah_rata, 0) AS harga_rendah
     FROM d JOIN dunia USING (bulan) JOIN neg USING (negara, bulan) JOIN mus USING (negara, kategori, bulan)
-    WHERE d.bulan >= DATE '2023-01-01' AND lonjak IS NOT NULL ORDER BY d.deret, d.bulan""").df()
+    WHERE d.bulan >= DATE '{mulai}' AND (lonjak IS NOT NULL OR NOT {hanya_berlabel}) ORDER BY d.deret, d.bulan""").df()
 
 
 def ukur(y, skor, bobot=None):

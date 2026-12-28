@@ -14,13 +14,13 @@ MIN_RIWAYAT = 24           # bulan pengamatan yang harus sudah ada pada bulan t
 KALI_ANEH = 3              # melompat >3x lalu kembali bulan berikutnya = kemungkinan salah catat
 
 
-def bangun(con, sumber, batas=BATAS_UJI):
+def bangun(con, sumber, batas=BATAS_UJI, saring="priceflag = 'actual'"):
     """Buat tabel `amatan`. Harga pada atau sesudah `batas` tidak dibaca sama sekali."""
     con.execute(f"""
     CREATE OR REPLACE TEMP TABLE dasar AS
       SELECT negara, market_id, kategori, komoditas, deret, bulan, ln(harga) AS lp
       FROM '{sumber}'
-      WHERE priceflag = 'actual' AND kategori <> 'non-food' AND pricetype IN ('Retail', 'Wholesale')
+      WHERE {saring} AND kategori <> 'non-food' AND pricetype IN ('Retail', 'Wholesale')
         AND harga > 0 AND bulan < DATE '{batas}';
     CREATE OR REPLACE TEMP TABLE bersih AS
       SELECT * EXCLUDE (naik, turun), count(*) OVER (PARTITION BY deret ORDER BY bulan) AS riwayat

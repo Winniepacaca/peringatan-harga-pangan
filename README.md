@@ -2,9 +2,11 @@
 
 Bisakah lonjakan harga pangan diperkirakan tiga bulan sebelumnya? Proyek ini memakai 4,7 juta harga bulanan dari 99 negara (WFP).
 
-**Status:** tahap 1 selesai: data bersih, definisi lonjakan, dan patokan sederhana. Belum ada model ML. Lihat [laporan tahap 1](docs/laporan_tahap1.md) dan [rancangan](docs/rancangan.md).
+**Status:** tahap 2 selesai. Di 2023-2024, 38% dari 10% peringatan teratas model diikuti lonjakan, dibanding 31-32% untuk patokan terbaik dan 11-13% untuk tebakan acak. Uji akhir pada data 2025 ke atas belum dijalankan. Untuk Indonesia hasilnya belum bisa disimpulkan.
 
-![Patokan sederhana](docs/gambar/4_patokan.png)
+Lihat [laporan tahap 1](docs/laporan_tahap1.md), [laporan tahap 2](docs/laporan_tahap2.md), dan [rancangan](docs/rancangan.md).
+
+![Model dan patokan](docs/gambar/6_model_vs_patokan.png)
 
 ## Menjalankan
 ```bash
@@ -15,6 +17,9 @@ python3.12 -m venv .venv && .venv/bin/pip install -r requirements.txt
 .venv/bin/python src/patokan.py    # patokan sederhana
 .venv/bin/python src/periksa.py    # uji ketahanan
 .venv/bin/python src/grafik.py
+.venv/bin/python src/model.py      # latih dan bandingkan, sekitar 40 detik
+.venv/bin/python src/periksa_model.py
+.venv/bin/python src/grafik_model.py
 .venv/bin/pytest -q
 ```
 
