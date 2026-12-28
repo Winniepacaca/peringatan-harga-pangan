@@ -10,7 +10,7 @@ Hasil: **berhasil.** Di data yang belum pernah dibuka, model lebih tepat dari pa
 | Tebakan acak (tingkat dasar) | 9,9% | 10,4% |
 | Patokan "harga rendah" | 28,2% | 31,2% |
 | **Model** | **36,4%** | **38,0%** |
-| Selisih model - patokan (selang 95%) | +4,0 sampai +11,9 poin | +3,5 sampai +10,5 poin |
+| Selisih model - patokan (selang 95%) | +4,0 sampai +11,8 poin | +3,5 sampai +10,5 poin |
 | Lonjakan yang tertangkap | 36,9% | 36,5% |
 | Model tahap 2 | 35,9% | 37,6% |
 | Average precision: model / patokan | 0,334 / 0,225 | 0,350 / 0,234 |

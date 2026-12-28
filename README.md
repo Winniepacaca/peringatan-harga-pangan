@@ -6,7 +6,7 @@ Bisakah lonjakan harga pangan diperkirakan tiga bulan sebelumnya? Proyek ini mem
 
 Modelnya gabungan gradient boosting dan extra trees dengan 22 fitur dari data harga. Kurs, harga dunia, curah hujan, dan harga pasar sekitar sudah dicoba dan tidak terbukti membantu.
 
-Lihat [laporan uji akhir](docs/laporan_uji_akhir.md), [laporan tahap 1](docs/laporan_tahap1.md), [laporan tahap 2](docs/laporan_tahap2.md), [laporan tahap 3](docs/laporan_tahap3.md), [laporan tahap 4](docs/laporan_tahap4.md), dan [rancangan](docs/rancangan.md).
+Mulai dari [notebook cerita proyek](notebooks/cerita_proyek.ipynb). Rinciannya ada di [laporan uji akhir](docs/laporan_uji_akhir.md), [laporan tahap 1](docs/laporan_tahap1.md), [laporan tahap 2](docs/laporan_tahap2.md), [laporan tahap 3](docs/laporan_tahap3.md), [laporan tahap 4](docs/laporan_tahap4.md), dan [rancangan](docs/rancangan.md).
 
 ![Uji akhir](docs/gambar/8_uji_akhir.png)
 
